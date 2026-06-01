@@ -1,0 +1,28 @@
+{
+  "name": "learning-loop",
+  "version": "0.1.0",
+  "description": "A classifier that learns your style from your own review corrections — few-shot retrieval over embeddings plus deterministic learned rules. No fine-tuning, no runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "llm",
+    "ai",
+    "few-shot",
+    "embeddings",
+    "human-in-the-loop",
+    "active-learning",
+    "classification"
+  ],
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
